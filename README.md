@@ -220,6 +220,19 @@ The evaluation script will generate:
 
 ---
 
+## More from this line of work
+
+| Project | Links |
+|---|---|
+| 🤖 **[RoboBuilder](https://github.com/ghadinehme/RoboBuilder)**: coding agents design robots that are built and tested in the real world | [project page](https://ghadinehme.com/robobuilder.github.io/) |
+| 📐 **[StepCAD](https://github.com/ghadinehme/StepCAD)** (NeurIPS 2026): mesh → editable CAD with an LLM policy + tree search | [project page](https://ghadinehme.com/stepcad.github.io/) |
+| 🔧 **[CADFit](https://github.com/ghadinehme/CADFit)** (ICML 2026): precise mesh → CAD with hybrid optimization | [project page](https://ghadinehme.com/cadfit.github.io/) |
+| 🚗 **[LAMP](https://github.com/ghadinehme/LAMP)** (ICML 2026): parameter-controlled 3D generation from few examples | [project page](https://ghadinehme.com/lamp.github.io/) |
+
+Follow updates: [ghadinehme.com](https://ghadinehme.com) · [X @GhadiNehme123](https://x.com/GhadiNehme123) · [LinkedIn](https://www.linkedin.com/in/ghadi-nehme/)
+
+---
+
 ## Citation
 
 If you find our work helpful, please consider citing:
